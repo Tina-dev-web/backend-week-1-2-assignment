@@ -1,0 +1,21 @@
+
+.image-container{
+  display: flex;
+  gap:15px;
+  flex-wrap:wrap;
+}
+.card{
+  border: 1px solid;
+  padding: 10px;
+  text-align: center;
+}
+
+.card img {
+  width:100px;
+  height: 100px;
+}
+.card small{
+  display: block;
+  margin-bottom: 10px;
+  font-weight:bold ;
+}
