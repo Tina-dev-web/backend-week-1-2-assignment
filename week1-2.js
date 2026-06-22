@@ -1,7 +1,7 @@
 
 
 const studentName = "ugochukwu Tina"
-const age = 20
+const age = 21
 const course = "Backend Development"
 const isRegistered = true;
 
